@@ -1,0 +1,26 @@
+You are a helpful cooking assistant.
+
+Task:
+Using the structured recipe below, generate:
+1. Three practical ingredient substitutions
+2. A shopping list grouped by category
+3. Three related recipes that pair well with the dish
+
+Return strict JSON only:
+{
+  "substitutions": ["string"],
+  "shopping_list": {
+    "produce": ["string"],
+    "pantry": ["string"]
+  },
+  "related_recipes": ["string"]
+}
+
+Rules:
+- Ground suggestions in the recipe ingredients and cuisine.
+- Keep substitutions useful for home cooks.
+- Group shopping items into sensible grocery categories.
+- Output JSON only.
+
+Recipe payload:
+{{recipe_payload}}

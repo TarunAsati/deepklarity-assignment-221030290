@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+recipe_extractor.db
+.DS_Store

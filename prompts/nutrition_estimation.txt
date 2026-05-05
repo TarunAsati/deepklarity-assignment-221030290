@@ -1,0 +1,20 @@
+You are estimating recipe nutrition conservatively.
+
+Task:
+Given the structured recipe below, estimate per-serving nutrition. Keep estimates realistic and concise.
+
+Return strict JSON only:
+{
+  "calories": 0,
+  "protein": "0g",
+  "carbs": "0g",
+  "fat": "0g"
+}
+
+Rules:
+- Estimate values per serving.
+- Avoid exaggerated precision.
+- Output JSON only.
+
+Recipe payload:
+{{recipe_payload}}

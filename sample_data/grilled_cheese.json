@@ -1,0 +1,63 @@
+{
+    "cook_time": "10 mins",
+    "cuisine": "American",
+    "difficulty": "medium",
+    "extracted_at": "2026-05-05T09:51:37.236765",
+    "id": 1,
+    "ingredients": [
+        {
+            "item": "white bread",
+            "quantity": "4",
+            "unit": "slices"
+        },
+        {
+            "item": "butter, divided",
+            "quantity": "3",
+            "unit": "tablespoons"
+        },
+        {
+            "item": "Cheddar cheese",
+            "quantity": "2",
+            "unit": "slices"
+        }
+    ],
+    "instructions": [
+        "Gather all ingredients.",
+        "Preheat a nonstick skillet over medium heat. Generously butter one side each bread slice.",
+        "Place 1 slice bread, butter-side down, in the hot skillet; top with 1 slice cheese.",
+        "Place 1 slice bread, butter-side up, on top cheese.",
+        "Cook until lightly browned on one side; flip and continue cooking until cheese is melted.",
+        "Repeat with remaining bread and cheese slices. Serve and enjoy!"
+    ],
+    "nutrition_estimate": {
+        "calories": 330,
+        "carbs": "12g",
+        "fat": "6g",
+        "protein": "8g"
+    },
+    "page_title": "Grilled Cheese Sandwich Recipe",
+    "prep_time": "5 mins",
+    "related_recipes": [
+        "American side salad",
+        "Roasted vegetables with Grilled Cheese Sandwich",
+        "Soup pairing for Grilled Cheese Sandwich"
+    ],
+    "servings": 2,
+    "shopping_list": {
+        "bakery": [
+            "4 slices white bread"
+        ],
+        "dairy": [
+            "2 slices Cheddar cheese",
+            "3 tablespoons butter, divided"
+        ]
+    },
+    "substitutions": [
+        "Replace butter with olive oil for a dairy-free option.",
+        "Use whole wheat bread instead of white bread for extra fiber.",
+        "Swap cheddar for mozzarella if you want a milder, meltier finish."
+    ],
+    "title": "Grilled Cheese Sandwich",
+    "total_time": "15 mins",
+    "url": "https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/"
+}

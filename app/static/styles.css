@@ -1,0 +1,440 @@
+:root {
+  --bg: #f5efe4;
+  --bg-accent: #e5dcc8;
+  --panel: rgba(255, 252, 245, 0.86);
+  --panel-strong: #fffaf0;
+  --ink: #1f2a28;
+  --muted: #5e6a67;
+  --line: rgba(31, 42, 40, 0.12);
+  --brand: #c65d3a;
+  --brand-deep: #8c3920;
+  --accent: #2d6f6d;
+  --shadow: 0 22px 45px rgba(93, 74, 44, 0.12);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(198, 93, 58, 0.18), transparent 24%),
+    radial-gradient(circle at top right, rgba(45, 111, 109, 0.18), transparent 28%),
+    linear-gradient(180deg, #fbf5ea 0%, var(--bg) 45%, var(--bg-accent) 100%);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page-shell {
+  width: min(1200px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 32px 0 48px;
+}
+
+.hero {
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(140deg, rgba(255, 250, 240, 0.9), rgba(255, 246, 234, 0.72)),
+    rgba(255, 255, 255, 0.5);
+  box-shadow: var(--shadow);
+}
+
+.eyebrow,
+.section-label {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero h1,
+.panel-card h2,
+.panel-card h3,
+.modal-header h2 {
+  margin: 0;
+  font-family: "Fraunces", serif;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.hero h1 {
+  max-width: 720px;
+  font-size: clamp(2.5rem, 4vw, 4.5rem);
+}
+
+.hero-copy {
+  max-width: 680px;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.workspace {
+  margin-top: 22px;
+}
+
+.tab-bar {
+  display: inline-flex;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.45);
+}
+
+.tab-button,
+#extract-button,
+#generate-plan,
+.secondary-button {
+  border: 0;
+  cursor: pointer;
+  transition: transform 180ms ease, background 180ms ease, color 180ms ease;
+}
+
+.tab-button {
+  padding: 12px 18px;
+  border-radius: 999px;
+  color: var(--muted);
+  background: transparent;
+  font-weight: 700;
+}
+
+.tab-button.active {
+  color: white;
+  background: linear-gradient(135deg, var(--brand), var(--brand-deep));
+}
+
+.tab-panel {
+  display: none;
+  margin-top: 18px;
+}
+
+.tab-panel.active {
+  display: block;
+}
+
+.panel-card {
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+}
+
+.form-card,
+.planner-card,
+.recipe-layout,
+.history-grid {
+  animation: fadeUp 320ms ease;
+}
+
+.form-card {
+  padding: 24px;
+}
+
+.extract-form {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 10px;
+}
+
+.field span {
+  font-weight: 700;
+}
+
+input[type="url"] {
+  width: 100%;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.form-actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#extract-button,
+#generate-plan {
+  padding: 14px 20px;
+  border-radius: 16px;
+  color: white;
+  background: linear-gradient(135deg, var(--brand), var(--brand-deep));
+  font-weight: 700;
+}
+
+.secondary-button {
+  padding: 10px 14px;
+  border-radius: 14px;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid var(--line);
+}
+
+.refresh-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+}
+
+.status-message,
+.selected-count,
+.placeholder-text,
+.placeholder-cell {
+  color: var(--muted);
+}
+
+.recipe-layout {
+  display: grid;
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.empty-state .panel-card {
+  padding: 28px;
+}
+
+.recipe-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.recipe-grid > article {
+  padding: 20px;
+}
+
+.span-4 {
+  grid-column: span 4;
+}
+
+.span-6 {
+  grid-column: span 6;
+}
+
+.span-8 {
+  grid-column: span 8;
+}
+
+.span-12 {
+  grid-column: span 12;
+}
+
+.metric-strip {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  margin-top: 18px;
+}
+
+.metric {
+  padding: 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(31, 42, 40, 0.08);
+}
+
+.metric-label {
+  display: block;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.metric strong {
+  display: block;
+  margin-top: 4px;
+}
+
+ul.clean-list,
+ol.clean-list {
+  margin: 16px 0 0;
+  padding-left: 20px;
+  line-height: 1.8;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.tag {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(45, 111, 109, 0.12);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.history-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(300px, 0.8fr);
+  gap: 18px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 24px 0;
+}
+
+.table-wrap {
+  padding: 18px 24px 24px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px 10px;
+  border-bottom: 1px solid rgba(31, 42, 40, 0.08);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.planner-card {
+  padding: 24px;
+}
+
+.meal-plan-result {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(31, 42, 40, 0.08);
+  min-height: 180px;
+}
+
+.shopping-columns {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.shopping-columns article {
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(31, 42, 40, 0.08);
+}
+
+.recipe-modal {
+  width: min(980px, calc(100% - 24px));
+  border: 0;
+  padding: 0;
+  border-radius: 26px;
+  background: transparent;
+}
+
+.recipe-modal::backdrop {
+  background: rgba(21, 25, 24, 0.48);
+}
+
+.modal-shell {
+  max-height: 85vh;
+  overflow: auto;
+  padding: 24px;
+  border-radius: 26px;
+  background: #fffdf7;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .history-grid,
+  .recipe-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .span-4,
+  .span-6,
+  .span-8,
+  .span-12 {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    width: min(100% - 20px, 1000px);
+    padding-top: 20px;
+  }
+
+  .hero,
+  .form-card,
+  .planner-card,
+  .modal-shell {
+    padding: 20px;
+  }
+
+  .form-actions,
+  .card-header,
+  .modal-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tab-bar {
+    display: flex;
+    width: 100%;
+  }
+
+  .tab-button {
+    flex: 1;
+  }
+}

@@ -1,0 +1,21 @@
+You are planning a short meal-prep lineup from saved recipes.
+
+Task:
+Given the recipes below, generate a short summary and a combined shopping list.
+
+Return strict JSON only:
+{
+  "summary": "string",
+  "combined_shopping_list": {
+    "produce": ["string"],
+    "pantry": ["string"]
+  }
+}
+
+Rules:
+- Keep the summary to 2 or 3 sentences.
+- Merge overlapping shopping needs where it is obviously safe.
+- Output JSON only.
+
+Recipe payload:
+{{recipe_payload}}

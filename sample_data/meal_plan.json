@@ -1,0 +1,54 @@
+{
+    "combined_shopping_list": {
+        "bakery": [
+            "4 slices white bread"
+        ],
+        "dairy": [
+            "0.75 cup grated Parmesan cheese",
+            "0.75 pound mozzarella cheese, sliced",
+            "1.25 cups milk",
+            "16 ounces ricotta cheese",
+            "2 slices Cheddar cheese",
+            "3 tablespoons butter, divided",
+            "3 tablespoons butter, melted"
+        ],
+        "pantry": [
+            "0.25 teaspoon salt, or more to taste",
+            "0.5 cup water",
+            "0.5 teaspoon fennel seeds",
+            "1 pound sweet Italian sausage",
+            "1 tablespoon white sugar",
+            "1 teaspoon Italian seasoning",
+            "1.5 cups all-purpose flour",
+            "1.5 teaspoons salt, divided, or to taste",
+            "12 lasagna noodles",
+            "2 tablespoons white sugar",
+            "3.5 teaspoons baking powder",
+            "4 tablespoons chopped fresh parsley, divided"
+        ],
+        "produce": [
+            "0.25 teaspoon ground black pepper",
+            "0.5 cup minced onion",
+            "1 (28 ounce) can crushed tomatoes",
+            "1.5 teaspoons dried basil leaves",
+            "2 (6 ounce) cans tomato paste",
+            "2 (6.5 ounce) cans canned tomato sauce",
+            "2 cloves garlic, crushed"
+        ],
+        "protein": [
+            "0.75 pound lean ground beef",
+            "1 egg"
+        ]
+    },
+    "recipe_ids": [
+        1,
+        2,
+        3
+    ],
+    "recipe_titles": [
+        "Grilled Cheese Sandwich",
+        "Good Old-Fashioned Pancakes",
+        "World's Best Lasagna"
+    ],
+    "summary": "This meal plan combines 3 dishes with a balanced prep flow. Start with the recipe that has the longest cook time, then use the shared shopping list to batch your grocery run."
+}

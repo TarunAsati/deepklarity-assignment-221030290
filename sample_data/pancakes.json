@@ -1,0 +1,88 @@
+{
+    "cook_time": "15 mins",
+    "cuisine": "American",
+    "difficulty": "medium",
+    "extracted_at": "2026-05-05T09:51:38.109614",
+    "id": 2,
+    "ingredients": [
+        {
+            "item": "all-purpose flour",
+            "quantity": "1.5",
+            "unit": "cups"
+        },
+        {
+            "item": "baking powder",
+            "quantity": "3.5",
+            "unit": "teaspoons"
+        },
+        {
+            "item": "white sugar",
+            "quantity": "1",
+            "unit": "tablespoon"
+        },
+        {
+            "item": "salt, or more to taste",
+            "quantity": "0.25",
+            "unit": "teaspoon"
+        },
+        {
+            "item": "milk",
+            "quantity": "1.25",
+            "unit": "cups"
+        },
+        {
+            "item": "butter, melted",
+            "quantity": "3",
+            "unit": "tablespoons"
+        },
+        {
+            "item": "egg",
+            "quantity": "1",
+            "unit": ""
+        }
+    ],
+    "instructions": [
+        "Gather all ingredients.",
+        "Sift flour, baking powder, sugar, and salt together in a large bowl. Make a well in the center and add milk, melted butter, and egg; mix until smooth.",
+        "Heat a lightly oiled griddle or pan over medium-high heat. Pour or scoop the batter onto the griddle, using approximately 1/4 cup for each pancake; cook until bubbles form and the edges are dry, about 2 to 3 minutes.",
+        "Flip and cook until browned on the other side. Repeat with remaining batter.",
+        "Serve and enjoy!"
+    ],
+    "nutrition_estimate": {
+        "calories": 242,
+        "carbs": "28g",
+        "fat": "14g",
+        "protein": "14g"
+    },
+    "page_title": "Good Old-Fashioned Pancakes Recipe (with Video)",
+    "prep_time": "5 mins",
+    "related_recipes": [
+        "American side salad",
+        "Roasted vegetables with Good Old-Fashioned Pancakes",
+        "Soup pairing for Good Old-Fashioned Pancakes"
+    ],
+    "servings": 8,
+    "shopping_list": {
+        "dairy": [
+            "1.25 cups milk",
+            "3 tablespoons butter, melted"
+        ],
+        "pantry": [
+            "0.25 teaspoon salt, or more to taste",
+            "1 tablespoon white sugar",
+            "1.5 cups all-purpose flour",
+            "3.5 teaspoons baking powder"
+        ],
+        "protein": [
+            "1 egg"
+        ]
+    },
+    "substitutions": [
+        "Replace butter with olive oil for a dairy-free option.",
+        "Add fresh herbs such as parsley or basil to brighten the final dish.",
+        "Use reduced-sodium pantry staples if you want a lighter everyday version."
+    ],
+    "title": "Good Old-Fashioned Pancakes",
+    "total_time": "20 mins",
+    "url": "https://www.allrecipes.com/recipe/21014/good-old-fashioned-pancakes/"
+}

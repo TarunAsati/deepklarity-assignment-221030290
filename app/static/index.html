@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe Extractor & Meal Planner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Assignment-ready demo</p>
+        <h1>Recipe Extractor & Meal Planner</h1>
+        <p class="hero-copy">
+          Paste a recipe URL, turn the article into structured data, then revisit saved
+          recipes and build a combined grocery plan.
+        </p>
+      </header>
+
+      <main class="workspace">
+        <nav class="tab-bar" aria-label="Recipe app sections">
+          <button class="tab-button active" data-tab="extract">Extract Recipe</button>
+          <button class="tab-button" data-tab="history">Saved Recipes</button>
+        </nav>
+
+        <section class="tab-panel active" id="tab-extract">
+          <div class="panel-card form-card">
+            <div>
+              <p class="section-label">Tab 1</p>
+              <h2>Extract a recipe from any blog URL</h2>
+            </div>
+            <form id="extract-form" class="extract-form">
+              <label class="field">
+                <span>Recipe blog URL</span>
+                <input
+                  id="recipe-url"
+                  type="url"
+                  placeholder="https://www.allrecipes.com/recipe/23891/grilled-cheese-sandwich/"
+                  required
+                />
+              </label>
+              <div class="form-actions">
+                <button id="extract-button" type="submit">Extract Recipe</button>
+                <label class="refresh-toggle">
+                  <input id="force-refresh" type="checkbox" />
+                  <span>Force refresh existing record</span>
+                </label>
+              </div>
+            </form>
+            <p id="status-message" class="status-message">Ready for the first recipe URL.</p>
+          </div>
+
+          <div id="extract-result" class="recipe-layout empty-state">
+            <div class="panel-card">
+              <p class="section-label">No recipe yet</p>
+              <h3>Your extracted recipe will appear here.</h3>
+              <p>We will render overview cards, ingredients, instructions, nutrition, and more.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="tab-history">
+          <div class="history-grid">
+            <div class="panel-card">
+              <div class="card-header">
+                <div>
+                  <p class="section-label">Tab 2</p>
+                  <h2>Saved recipe history</h2>
+                </div>
+                <button id="refresh-history" class="secondary-button" type="button">Refresh</button>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Meal Plan</th>
+                      <th>Title</th>
+                      <th>Cuisine</th>
+                      <th>Difficulty</th>
+                      <th>Date extracted</th>
+                      <th>Details</th>
+                    </tr>
+                  </thead>
+                  <tbody id="history-body">
+                    <tr>
+                      <td colspan="6" class="placeholder-cell">No recipes saved yet.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="panel-card planner-card">
+              <p class="section-label">Optional mode</p>
+              <h2>Meal planner</h2>
+              <p>
+                Select 3 to 5 saved recipes, then generate a combined shopping list for the week.
+              </p>
+              <p id="selected-count" class="selected-count">0 recipes selected</p>
+              <button id="generate-plan" type="button">Generate Meal Plan</button>
+              <div id="meal-plan-result" class="meal-plan-result">
+                <p class="placeholder-text">The shopping summary will appear here.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <dialog id="recipe-modal" class="recipe-modal">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <p class="section-label">Recipe details</p>
+            <h2 id="modal-title">Recipe</h2>
+          </div>
+          <button id="close-modal" class="secondary-button" type="button">Close</button>
+        </div>
+        <div id="modal-content"></div>
+      </div>
+    </dialog>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

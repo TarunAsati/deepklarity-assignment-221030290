@@ -1,0 +1,12 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+sqlalchemy==2.0.40
+psycopg[binary]==3.2.7
+pydantic==2.11.4
+pydantic-settings==2.8.1
+requests==2.32.3
+beautifulsoup4==4.13.4
+lxml==5.3.2
+langchain==0.3.25
+langchain-google-genai==2.1.4
+python-dotenv==1.0.1

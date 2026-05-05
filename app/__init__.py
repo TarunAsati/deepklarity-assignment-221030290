@@ -1,0 +1,1 @@
+"""Recipe extractor application package."""
